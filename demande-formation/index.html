@@ -1,17 +1,29 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Icônes : Lucide (https://lucide.dev), licence ISC -->
-<!-- Boîte à outils RH. Conçu et réalisé par Shams Guettaf, Anthropotech Lab. © 2026. Voir LICENSE. -->
+<!--
+  ============================================================
+  Boîte à outils RH des collectivités : Demande de formation
+  Conçu et réalisé par Shams Guettaf, Anthropotech Lab
+  © 2026 Shams Guettaf. Tous droits réservés, utilisation gratuite
+  autorisée dans les conditions du fichier LICENSE.
+  https://shamsetdean.github.io/outils-rh/
+  La mention de l'auteur doit être conservée.
+  Icônes : Lucide (https://lucide.dev), licence ISC
+  ============================================================
+-->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Demande de formation : Boîte à outils RH des collectivités</title>
 <meta name="description" content="Formulaire de demande de formation pour agent territorial : CNFPT, perfectionnement, préparation aux concours, compte personnel de formation.">
 <meta name="author" content="Shams Guettaf">
+<meta name="copyright" content="© 2026 Shams Guettaf, Anthropotech Lab">
+<meta name="creator" content="Shams Guettaf, Anthropotech Lab">
 <meta name="theme-color" content="#14213d">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <style>
+/* Boîte à outils RH · Demande de formation · Conçu et réalisé par Shams Guettaf, Anthropotech Lab · © 2026 */
   :root{--ink:#14213d;--paper:#fbf8f1;--accent:#e4572e;--teal:#1b998b;--gold:#f3a712;--soft:#e9e4d8;--muted:#5b6478;--white:#fff;--radius:18px;--warn:#b3261e}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -221,7 +233,14 @@
 </div></footer>
 
 <script>
+/*
+ * Boîte à outils RH des collectivités : Demande de formation
+ * Conçu et réalisé par Shams Guettaf, Anthropotech Lab. © 2026 Shams Guettaf.
+ * Tous droits réservés, utilisation gratuite autorisée (voir LICENSE). Mention de l'auteur à conserver.
+ */
+const AUTEUR="Shams Guettaf, Anthropotech Lab";
 const SLUG="demande-formation",TITLE="Demande de formation";
+console.info("Boîte à outils RH · "+TITLE+" · Conçu et réalisé par "+AUTEUR+" · © 2026");
 
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const num=v=>{const n=parseFloat(String(v??'').replace(/\s/g,'').replace(',','.'));return isFinite(n)?n:0};

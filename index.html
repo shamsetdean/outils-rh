@@ -1,13 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Icônes : Lucide (https://lucide.dev), licence ISC -->
-<!-- Boîte à outils RH. Auteur : Shams Guettaf (Anthropotech Lab). Voir LICENSE. -->
+<!--
+  ============================================================
+  Boîte à outils RH des collectivités : catalogue
+  Conçu et réalisé par Shams Guettaf, Anthropotech Lab
+  © 2026 Shams Guettaf. Tous droits réservés, utilisation gratuite
+  autorisée dans les conditions du fichier LICENSE.
+  https://shamsetdean.github.io/outils-rh/
+  La mention de l'auteur doit être conservée.
+  Icônes : Lucide (https://lucide.dev), licence ISC
+  ============================================================
+-->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Boîte à outils RH des collectivités : outils numériques gratuits</title>
 <meta name="description" content="Outils numériques gratuits pour les ressources humaines des collectivités territoriales : feuilles d'heures, congés, compte épargne-temps, rémunération, entretien professionnel. Sans compte, sans traceur, utilisables hors ligne.">
 <meta name="author" content="Shams Guettaf">
+<meta name="copyright" content="© 2026 Shams Guettaf, Anthropotech Lab">
+<meta name="creator" content="Shams Guettaf, Anthropotech Lab">
 <meta name="theme-color" content="#14213d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -26,6 +37,7 @@
 <meta name="twitter:description" content="Feuilles d'heures, congés, rémunération, entretien professionnel. Gratuit, sans compte, rien ne quitte votre ordinateur.">
 <meta name="twitter:image" content="https://shamsetdean.github.io/outils-rh/og-image.png">
 <style>
+  /* Boîte à outils RH · Conçu et réalisé par Shams Guettaf, Anthropotech Lab · © 2026 */
   :root{
     --ink:#14213d; --paper:#fbf8f1; --accent:#e4572e; --teal:#1b998b;
     --gold:#f3a712; --soft:#e9e4d8; --muted:#5b6478; --white:#ffffff;
@@ -331,7 +343,7 @@
   </details>
 
   <div class="bottom">
-    <span>© 2026 Shams Guettaf, Anthropotech Lab. Conçu et réalisé par Shams Guettaf. Catalogue mis à jour le 2 décembre 2026.</span>
+    <span>© 2026 Shams Guettaf, Anthropotech Lab. Conçu et réalisé par Shams Guettaf. Catalogue mis à jour le 2 décembre 2026 : 24 outils.</span>
     <a href="#" style="color:inherit">Retour en haut</a>
   </div>
 </div></footer>
@@ -339,6 +351,12 @@
 <button id="toTop" aria-label="Retour en haut"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <script>
+/*
+ * Boîte à outils RH des collectivités : catalogue
+ * Conçu et réalisé par Shams Guettaf, Anthropotech Lab. © 2026 Shams Guettaf.
+ * Tous droits réservés, utilisation gratuite autorisée (voir LICENSE). Mention de l'auteur à conserver.
+ */
+console.info('Boîte à outils RH · Conçu et réalisé par Shams Guettaf, Anthropotech Lab · © 2026');
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -353,7 +371,9 @@ const THEMES={
   conges:{label:"Congés et absences",c:"var(--gold)"},
   remu:{label:"Rémunération et carrière",c:"var(--accent)"},
   entretien:{label:"Entretien et formation",c:"var(--teal)"},
-  arrivee:{label:"Arrivée et déplacements",c:"var(--gold)"}
+  arrivee:{label:"Arrivée et déplacements",c:"var(--gold)"},
+  recrut:{label:"Recrutement et parcours",c:"var(--accent)"},
+  sante:{label:"Santé et sécurité",c:"var(--teal)"}
 };
 const I={
   clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
@@ -367,6 +387,18 @@ const I={
   clip:'<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>',
   cap:'<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
   checks:'<path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>',
+  team:'<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/>',
+  heart:'<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>',
+  home:'<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  pie:'<path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"/><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/>',
+  bell:'<path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>',
+  baby:'<path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/>',
+  file:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+  star:'<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
+  move:'<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
+  award:'<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>',
+  cross:'<path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"/>',
+  shield:'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
   car:'<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>'
 };
 const OUTILS=[
@@ -381,7 +413,19 @@ const OUTILS=[
   {t:"entretien",i:"clip",nom:"Entretien professionnel annuel",desc:"Trame complète de l'entretien : bilan, objectifs, compétences, souhaits de formation.",url:"entretien-professionnel/",etat:"beta"},
   {t:"entretien",i:"cap",nom:"Demande de formation",desc:"Formation CNFPT, compte personnel de formation, préparation aux concours, avec avis hiérarchique.",url:"demande-formation/",etat:"beta"},
   {t:"arrivee",i:"checks",nom:"Arrivée et départ d'un agent",desc:"Liste de contrôle : matériel, accès informatiques, badges, clés, comptes à ouvrir ou à fermer.",url:"arrivee-depart/",etat:"beta"},
-  {t:"arrivee",i:"car",nom:"Ordre de mission et frais de déplacement",desc:"Ordre de mission et état de frais : indemnités kilométriques, repas, nuitées.",url:"frais-deplacement/",etat:"beta"}
+  {t:"arrivee",i:"car",nom:"Ordre de mission et frais de déplacement",desc:"Ordre de mission et état de frais : indemnités kilométriques, repas, nuitées.",url:"frais-deplacement/",etat:"beta"},
+  {t:"conges",i:"team",nom:"Planning annuel des congés d'équipe",desc:"Vue mensuelle des absences d'un service, jours décomptés par agent, alerte quand trop d'agents sont absents.",url:"planning-conges/",etat:"beta"},
+  {t:"conges",i:"heart",nom:"Suivi des droits en maladie ordinaire",desc:"Jour de carence, 90 % puis demi-traitement, calculés sur douze mois glissants.",url:"maladie-ordinaire/",etat:"beta"},
+  {t:"temps",i:"home",nom:"Demande de télétravail",desc:"Jours fixes et flottants, lieu, équipement, contrôle des plafonds et forfait télétravail.",url:"demande-teletravail/",etat:"beta"},
+  {t:"temps",i:"pie",nom:"Demande de temps partiel",desc:"De droit ou sur autorisation, quotité, organisation, effet sur le traitement et les congés.",url:"demande-temps-partiel/",etat:"beta"},
+  {t:"temps",i:"bell",nom:"Calculateur d'astreintes",desc:"Indemnités d'astreinte et d'intervention, filière technique et autres filières, montants 2025.",url:"astreintes/",etat:"beta"},
+  {t:"remu",i:"baby",nom:"Supplément familial de traitement",desc:"Montant du SFT selon le nombre d'enfants à charge et l'indice majoré.",url:"supplement-familial/",etat:"beta"},
+  {t:"recrut",i:"file",nom:"Générateur de fiche de poste",desc:"Missions, activités, compétences, conditions d'exercice : une trame prête à signer.",url:"fiche-poste/",etat:"beta"},
+  {t:"recrut",i:"star",nom:"Grille d'entretien de recrutement",desc:"Critères pondérés, notes par candidat, classement et synthèse du jury.",url:"grille-recrutement/",etat:"beta"},
+  {t:"recrut",i:"move",nom:"Demande de mobilité interne",desc:"Candidature à un poste vacant, avis des deux responsables de service et du service RH.",url:"mobilite-interne/",etat:"beta"},
+  {t:"recrut",i:"award",nom:"Certificat de travail",desc:"Certificat de fin de fonctions d'un agent contractuel, mis en page et prêt à signer.",url:"certificat-travail/",etat:"beta"},
+  {t:"sante",i:"cross",nom:"Déclaration d'accident de service",desc:"Accident de service ou de trajet : circonstances, lésions, témoins et délais à respecter.",url:"accident-service/",etat:"beta"},
+  {t:"sante",i:"shield",nom:"Suivi des formations obligatoires",desc:"Habilitation électrique, SST, CACES : échéances et alertes avant expiration.",url:"formations-obligatoires/",etat:"beta"}
 ];
 const ETATS={soon:["soon","En préparation"],beta:["beta","Version bêta"],ok:["ok","Disponible"]};
 const svg=p=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';
