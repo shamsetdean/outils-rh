@@ -13,7 +13,7 @@
 
 </div>
 
-> **Version bêta.** Les calculs s'appuient sur les textes officiels vérifiés le 2 décembre 2026. Ils restent indicatifs et ne remplacent ni les délibérations de la collectivité, ni l'avis de son service RH.
+> **Version bêta.** Les calculs s'appuient sur les sources citées dans chaque outil, vérifiées le 2 décembre 2026. Ils restent indicatifs et ne remplacent ni les délibérations de la collectivité, ni l'avis de son service RH.
 
 ## Présentation
 
@@ -53,7 +53,7 @@ Une feuille d'heures, une demande de congés, un ordre de mission : dans beaucou
 - **Gratuit** : aucun abonnement, aucune licence à acheter.
 - **Aucune donnée collectée** : ce qui est saisi reste dans le navigateur de l'utilisateur. Pas de serveur, pas de cookie, pas de traceur.
 - **Hors ligne** : chaque outil tient dans une seule page, sans ressource extérieure.
-- **Sourcé** : chaque règle de calcul renvoie aux textes publiés sur Légifrance et service-public.fr.
+- **Sourcé** : chaque outil se termine par la liste de ses sources, avec leur lien (service-public.fr, sites ministériels, centres de gestion, par exemple).
 - **Prêt à transmettre** : impression ou PDF au format A4, préparation d'un mail, visas.
 
 ## Arborescence
